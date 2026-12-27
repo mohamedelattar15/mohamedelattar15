@@ -1,0 +1,24 @@
+{
+ "user": "mohamedelattar15",
+ "word": "MOHAMED",
+ "dark": {
+  "empty": "#1b1f2b",
+  "word": "#4cc9b0",
+  "levels": [
+   "#14433c",
+   "#1f6f62",
+   "#2f9c88",
+   "#4cc9b0"
+  ]
+ },
+ "light": {
+  "empty": "#eceef1",
+  "word": "#0f766e",
+  "levels": [
+   "#b7e4dc",
+   "#74cabb",
+   "#35a18f",
+   "#0f766e"
+  ]
+ }
+}

@@ -129,3 +129,10 @@ I am interested in connecting with researchers, engineers, and professionals wor
 **Building AI. Engineering Data. Creating Impact.**
 
 </div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
+  <img src="assets/graph-light.svg" width="100%" alt="My GitHub contributions rearranging themselves to spell Mohamed">
+</picture>
