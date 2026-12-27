@@ -28,7 +28,10 @@ I’m a Master’s student in **Artificial Intelligence and Data Science** at th
 
 ## Technical Skills
 
-<img src="assets/skills.svg" width="100%" alt="Python, PyTorch, PyTorch Geometric, Scikit-Learn, TensorFlow, LangChain, LangGraph, Ollama, RAG, Hugging Face, Apache Spark, Apache Kafka, Airflow, PostgreSQL, pgvector, MongoDB, FastAPI, Flask, Power BI, Docker, Git">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills.svg">
+  <img src="assets/skills-light.svg" width="100%" alt="Programming: Python, SQL, TypeScript, JavaScript; LLM and AI Engineering: LLMs, RAG, AI Agents, LangGraph, LangChain, Ollama, Hugging Face, Prompt Engineering; Machine Learning and Deep Learning: PyTorch, TensorFlow, Scikit-learn, Transformers, CNNs, GNNs, Computer Vision; RAG and Information Retrieval: Embeddings, Semantic Search, Hybrid Search, BM25, RRF, pgvector, FAISS; Backend and AI Integration: FastAPI, Flask, REST APIs, Pydantic, PostgreSQL, MongoDB; Data Engineering and MLOps: Pandas, NumPy, Apache Spark, Kafka, Airflow, Power BI, Docker, Git">
+</picture>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
