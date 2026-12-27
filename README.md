@@ -108,7 +108,7 @@ A data analytics project focused on business performance and sales forecasting.
 
 ## GitHub Statistics
 
-<img src="assets/stats.svg" width="100%" alt="530 contributions in the last year, 72 active days, 20 public repositories">
+<img src="assets/stats.svg" width="100%" alt="534 contributions, 72 active days, longest streak 9 days, 30 repositories">
 
 <img src="assets/divider.svg" width="100%" alt="">
 
