@@ -9,7 +9,7 @@
 
 <img src="assets/typing.svg" width="100%" alt="AI Engineer, Data Scientist, RAG and LLM agents, Data Engineering">
 
-### AI Engineer | Data Scientist | AI & Data Engineering
+### AI Engineer | LLMs & RAG · Machine Learning · Data Engineering
 
 *Building intelligent systems through Machine Learning, Generative AI, and Data Engineering.*
 
@@ -22,36 +22,27 @@
 
 ## About Me
 
-I am a Master's student in **Artificial Intelligence and Data Science** at the Faculty of Sciences and Techniques of Tangier, Morocco.
-
-My interests lie at the intersection of **Artificial Intelligence, Machine Learning, Generative AI, and Data Engineering**. I enjoy designing practical AI solutions, developing intelligent applications, and transforming complex data into meaningful insights.
-
-- 🎓 Master's student in Artificial Intelligence and Data Science.
-- 🤖 Interested in AI Engineering, LLMs, RAG systems, and Machine Learning.
-- 📊 Experienced in data analysis, predictive modeling, and Big Data technologies.
-- 🔬 Research interest: Arabic Legal Question Answering and hybrid RAG architectures.
-- 🚀 Focused on building reliable, scalable, and useful AI applications.
+I’m a Master’s student in **Artificial Intelligence and Data Science** at the Faculty of Sciences and Techniques of Tangier, Morocco. I build RAG and AI agent applications, machine learning models and data pipelines.
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## Technical Skills
 
-<img src="assets/skills.svg" width="100%" alt="Python, PyTorch, Scikit-Learn, TensorFlow, YOLO, LangChain, LangGraph, Ollama, RAG, Hugging Face, Apache Spark, Apache Kafka, PostgreSQL, MongoDB, DuckDB, FastAPI, Flask, Streamlit, Power BI, Docker, Git">
+<img src="assets/skills.svg" width="100%" alt="Python, PyTorch, PyTorch Geometric, Scikit-Learn, TensorFlow, LangChain, LangGraph, Ollama, RAG, Hugging Face, Apache Spark, Apache Kafka, Airflow, PostgreSQL, pgvector, MongoDB, FastAPI, Flask, Power BI, Docker, Git">
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## Featured Projects
 
-### ⚖️ Hybrid RAG for Arabic Legal Question Answering
+### ⚖️ JurisMaroc: Hybrid RAG for Arabic Legal QA
 
 <img src="assets/rag.svg" width="100%" alt="Hybrid retrieval: dense and BM25 fused with RRF">
 
 A research-oriented project exploring hybrid retrieval techniques for answering questions about Moroccan legislation.
 
-- Hybrid retrieval combining Dense Retrieval and BM25.
-- Reciprocal Rank Fusion (RRF).
+- Dense retrieval (BGE-M3) and BM25, merged with Reciprocal Rank Fusion (RRF).
 - PostgreSQL and pgvector with HNSW indexing.
-- Evaluation using Hit@5, Recall@5, and MRR.
+- Hybrid results: Hit@5 68.75%, Recall@5 59.38%.
 
 **Research paper:** *A Hybrid RAG Framework for Arabic Legal QA: A Case Study on Moroccan Law.*
 
@@ -65,10 +56,9 @@ A research-oriented project exploring hybrid retrieval techniques for answering 
 
 An AI-powered conversational application designed to support interaction with medical information.
 
-- Flask backend and locally hosted LLM using Ollama.
-- OCR and medical document preprocessing.
-- Embeddings and LangChain-based retrieval.
-- Conversation context and session memory.
+- Flask backend with a local LLM (Ollama).
+- OCR for medical documents and semantic search with LangChain.
+- Conversational memory per session.
 
 ### 🧬 Molecular Property Prediction with Graph Neural Networks
 
@@ -76,10 +66,10 @@ An AI-powered conversational application designed to support interaction with me
 
 An exploration of Graph Neural Networks for molecular property prediction.
 
-- Graph-based molecular representations.
-- GCN and other GNN architectures.
-- PyTorch and PyTorch Geometric.
-- Experiments with molecular datasets such as ESOL and QM9.
+- GCN, GraphSAGE, GAT and GIN built with PyTorch Geometric.
+- Compared with a fingerprint + Random Forest baseline on ESOL with a scaffold split.
+
+[Code](https://github.com/mohamedelattar15/Molecular-Property-Prediction)
 
 ### 📊 E-commerce Business Intelligence & Forecasting
 
@@ -87,34 +77,30 @@ An exploration of Graph Neural Networks for molecular property prediction.
 
 A data analytics project focused on business performance and sales forecasting.
 
-- Data analysis and visualization.
-- Prophet forecasting and Random Forest modeling.
-- Model evaluation using MAE, RMSE, WMAPE, and R².
-- BI-oriented insights for decision support.
+- Power BI dashboards and basket analysis.
+- Prophet forecasting (R² 0.89, WMAPE 9.7%) and Random Forest (R² 0.82).
+
+[Code](https://github.com/mohamedelattar15/-Smart-E-Commerce-Analytics-Predictive-Sales-Dashboard)
+
+**More work:** [InterviewAI](https://github.com/mohamedelattar15/interviewai) · [AgentForge](https://github.com/mohamedelattar15/AgentForge) · [Criminal behavior detection](https://github.com/mohamedelattar15/-Criminal-Behavior-Detection-Advanced-Surveillance-Intelligence) · [Real-time Amazon review analytics](https://github.com/mohamedelattar15/End-To-End-Real-Time-Sentiment-Analytics---Recommendation-Platform)
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## Research Interests
 
-- Generative Artificial Intelligence
-- Retrieval-Augmented Generation (RAG)
-- Large Language Models and AI Agents
-- Graph Neural Networks
-- Natural Language Processing
-- Big Data and Data Engineering
-- Predictive Analytics
+Arabic legal NLP and retrieval · LLM agents · Graph neural networks
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## GitHub Statistics
 
-<img src="assets/stats.svg" width="100%" alt="534 contributions, 72 active days, longest streak 9 days, 30 repositories">
+<img src="assets/stats.svg" width="100%" alt="535 contributions, 72 active days, longest streak 9 days, 30 repositories">
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## Let's Connect
 
-I am interested in connecting with researchers, engineers, and professionals working on Artificial Intelligence, Data Science, and innovative technology projects.
+[LinkedIn](https://linkedin.com/in/mohamedelattar15)
 
 <div align="center">
 
