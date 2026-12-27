@@ -5,6 +5,8 @@
   <img src="assets/signature-light.svg" width="100%" alt="Mohamed El Attar, AI and Data Science, Tangier, Morocco">
 </picture>
 
+# From data to answers.
+
 ### AI Engineer | Data Scientist | AI & Data Engineering
 
 *Building intelligent systems through Machine Learning, Generative AI, and Data Engineering.*
@@ -40,6 +42,8 @@ My interests lie at the intersection of **Artificial Intelligence, Machine Learn
 
 ### ⚖️ Hybrid RAG for Arabic Legal Question Answering
 
+<img src="assets/rag.svg" width="100%" alt="Hybrid retrieval: dense and BM25 fused with RRF">
+
 A research-oriented project exploring hybrid retrieval techniques for answering questions about Moroccan legislation.
 
 - Hybrid retrieval combining Dense Retrieval and BM25.
@@ -55,6 +59,8 @@ A research-oriented project exploring hybrid retrieval techniques for answering 
 
 ### 🏥 Medical Conversational Assistant
 
+<img src="assets/medical.svg" width="100%" alt="Document to OCR, embeddings and a local LLM">
+
 An AI-powered conversational application designed to support interaction with medical information.
 
 - Flask backend and locally hosted LLM using Ollama.
@@ -64,6 +70,8 @@ An AI-powered conversational application designed to support interaction with me
 
 ### 🧬 Molecular Property Prediction with Graph Neural Networks
 
+<img src="assets/molecule.svg" width="100%" alt="Molecule as a graph predicting a property">
+
 An exploration of Graph Neural Networks for molecular property prediction.
 
 - Graph-based molecular representations.
@@ -72,6 +80,8 @@ An exploration of Graph Neural Networks for molecular property prediction.
 - Experiments with molecular datasets such as ESOL and QM9.
 
 ### 📊 E-commerce Business Intelligence & Forecasting
+
+<img src="assets/forecast.svg" width="100%" alt="Sales history and forecast, illustration">
 
 A data analytics project focused on business performance and sales forecasting.
 
