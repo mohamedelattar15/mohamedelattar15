@@ -106,15 +106,7 @@ A data analytics project focused on business performance and sales forecasting.
 
 ## GitHub Statistics
 
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohamedelattar15&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedelattar15&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=mohamedelattar15&theme=tokyonight&hide_border=true)
-
-</div>
+<img src="assets/stats.svg" width="100%" alt="530 contributions in the last year, 72 active days, 20 public repositories">
 
 ---
 
