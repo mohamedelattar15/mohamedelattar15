@@ -7,6 +7,8 @@
 
 # From data to answers.
 
+<img src="assets/typing.svg" width="100%" alt="AI Engineer, Data Scientist, RAG and LLM agents, Data Engineering">
+
 ### AI Engineer | Data Scientist | AI & Data Engineering
 
 *Building intelligent systems through Machine Learning, Generative AI, and Data Engineering.*
@@ -16,7 +18,7 @@
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## About Me
 
@@ -30,13 +32,13 @@ My interests lie at the intersection of **Artificial Intelligence, Machine Learn
 - 🔬 Research interest: Arabic Legal Question Answering and hybrid RAG architectures.
 - 🚀 Focused on building reliable, scalable, and useful AI applications.
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Technical Skills
 
 <img src="assets/skills.svg" width="100%" alt="Python, PyTorch, Scikit-Learn, TensorFlow, YOLO, LangChain, LangGraph, Ollama, RAG, Hugging Face, Apache Spark, Apache Kafka, PostgreSQL, MongoDB, DuckDB, FastAPI, Flask, Streamlit, Power BI, Docker, Git">
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Featured Projects
 
@@ -90,7 +92,7 @@ A data analytics project focused on business performance and sales forecasting.
 - Model evaluation using MAE, RMSE, WMAPE, and R².
 - BI-oriented insights for decision support.
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Research Interests
 
@@ -102,13 +104,13 @@ A data analytics project focused on business performance and sales forecasting.
 - Big Data and Data Engineering
 - Predictive Analytics
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## GitHub Statistics
 
 <img src="assets/stats.svg" width="100%" alt="530 contributions in the last year, 72 active days, 20 public repositories">
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Let's Connect
 
